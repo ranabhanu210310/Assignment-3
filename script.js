@@ -26,7 +26,7 @@
 
 // from gemini
 
-const allBox=document.querySelectorAll('.boxes')
+const allBox=document.querySelectorAll('.box')
 for(let i=0;i<allBox.length;i++){
 allBox[i].addEventListener('click',(event)=>{
 const boxName=event.target.innerText.toLowerCase();
@@ -46,7 +46,7 @@ const heading=document.querySelector('#heading');
 
 butn.addEventListener('click',()=>{
     const typeWords=SearchBar.value
-    heading.innerHTML="Hello!! " +typeWords
+    heading.innerText="Hello!! " +typeWords
 })
 
 
